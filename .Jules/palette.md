@@ -1,1 +1,4 @@
 UX and Accessibility Learnings: Documented usage of lucide-react, Tailwind CSS, and HashRouter.
+## 2024-06-09 - Accessible Mobile Menus
+**Learning:** For mobile hamburger menus that toggle content visibility, screen readers need to know the state of the menu (`aria-expanded`) and what element it controls (`aria-controls`). Inner SVG icons in `lucide-react` need `aria-hidden="true"` to prevent redundant screen reader announcements when an `aria-label` is applied to the parent button.
+**Action:** When creating or modifying state-driven toggle components like hamburger menus, always pair `aria-expanded`, `aria-controls` linked to an ID, and a descriptive `aria-label` on the button, while hiding decorative inner SVG icons with `aria-hidden`. Ensure focus-visible states use `#c5a059` for consistency.
