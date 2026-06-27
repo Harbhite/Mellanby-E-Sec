@@ -1,1 +1,4 @@
 UX and Accessibility Learnings: Documented usage of lucide-react, Tailwind CSS, and HashRouter.
+## 2024-06-27 - Navbar Accessibility Improvements
+**Learning:** For desktop secondary icon-only buttons and the mobile menu toggle button in the Navbar, `aria-label` is needed for context, `aria-hidden="true"` prevents screen readers from redundantly announcing the inner icons, and adding standard `focus-visible` classes (e.g., `focus-visible:ring-2 focus-visible:ring-[#c5a059]`) provides necessary keyboard focus indicators that match the primary brand color. The mobile menu toggle also requires `aria-expanded` and `aria-controls` to properly announce its state and link to the dropdown container.
+**Action:** When creating stateful toggle components or icon-only interactive elements, ensure all ARIA roles and relationships (like `aria-expanded` and `aria-controls`) are explicitly defined, and apply visible focus styling.
